@@ -1,14 +1,13 @@
-# FightBase Import Manager V2.2
+# FightBase Import Manager V2.3
 
 Kostenlose Version ohne Google API und ohne Google Cloud.
 
-## Neu in V2.2
+## Neu in V2.3
 
-- Sehr strenger Kampfsport-Filter
-- Blockiert Restaurants, Kirchen, Shops, Paketstationen, Lager, Ärzte usw.
-- Eintrag muss Kampfsport-Signal UND passenden Namen haben
+- Filter ist wieder lockerer, damit echte Kampfsportvereine nicht verloren gehen
+- Offensichtliche Fehltreffer werden weiter blockiert
 - CSV bleibt im Wix-CMS-Format
 
-## Datenquelle
+## Hinweis
 
-OpenStreetMap / Overpass API.
+Einzelne falsche Treffer können noch vorkommen und können danach im Wix-CMS gelöscht werden.

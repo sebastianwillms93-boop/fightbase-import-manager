@@ -15,7 +15,7 @@ export default function Home() {
     }
 
     setLoading(true);
-    setStatus("Strenge Kampfsport-Suche läuft...");
+    setStatus("Kampfsport-Suche läuft...");
 
     try {
       const res = await fetch("/api/export", {
@@ -51,10 +51,10 @@ export default function Home() {
     <main className="page">
       <section className="card">
         <div className="badge">FightBase</div>
-        <h1>Import Manager V2.2</h1>
+        <h1>Import Manager V2.3</h1>
         <p>
-          Sehr strenger Kampfsport-Filter. Keine Google API, keine Kreditkarte.
-          Restaurants, Shops, Kirchen, Paketstationen und andere Fehltreffer werden blockiert.
+          Kostenlos ohne Google API. Der Filter ist lockerer, damit echte Kampfsportvereine nicht verloren gehen.
+          Offensichtliche Fehltreffer werden weiter blockiert.
         </p>
 
         <label>Stadt oder Landkreis</label>
@@ -73,7 +73,7 @@ export default function Home() {
           Ausgabe: Title, Sportart, Mitglieder, Adresse, Web-site, Instagram, E-Mail, Beschreibung, Freigabe erhalten, Gyms (Item), Gyms (List).
         </div>
         <div className="small">
-          Hinweis: Der Filter ist jetzt bewusst streng. Lieber weniger, dafür echte Kampfsport-Treffer.
+          Falsche Treffer können im Wix-CMS manuell gelöscht werden.
         </div>
       </section>
     </main>
