@@ -2,7 +2,7 @@ import "./globals.css";
 
 export const metadata = {
   title: "FightBase Import Manager",
-  description: "Kostenloser CSV Import Manager für FightBase"
+  description: "Strenger Kampfsport CSV Import Manager für FightBase"
 };
 
 export default function RootLayout({ children }) {
