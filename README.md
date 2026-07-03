@@ -1,42 +1,27 @@
-# FightBase Web Import App
+# FightBase Import Manager V2
 
-Web-App für FightBase: Stadt eingeben und CSV im Wix-CMS-Format herunterladen.
+Kostenlose Version ohne Google API und ohne Google Cloud.
 
-## Start auf dem Mac
+## Funktionen
 
-1. Node.js installieren: https://nodejs.org
-2. ZIP entpacken
-3. Terminal im Ordner öffnen
-4. Installieren:
+- Stadt oder Landkreis eingeben
+- öffentliche OpenStreetMap/Overpass-Daten durchsuchen
+- Kampfsport-Orte herausfiltern
+- CSV im Wix-CMS-Format exportieren
+- keine Kreditkarte nötig
+- keine Google Places API nötig
 
-```bash
-npm install
-```
+## Wix-CMS-Spalten
 
-5. Datei `.env.local` erstellen:
-
-```bash
-GOOGLE_PLACES_API_KEY=DEIN_GOOGLE_PLACES_API_KEY
-```
-
-6. Starten:
-
-```bash
-npm run dev
-```
-
-7. Browser öffnen:
-
-```text
-http://localhost:3000
-```
+Title, Sportart, Mitglieder, Adresse, Web-site, Instagram, E-Mail, Beschreibung, Freigabe erhalten, Gyms (Item), Gyms (List)
 
 ## Vercel
 
-Bei Vercel als Environment Variable setzen:
+Dieses Projekt kann direkt auf Vercel deployed werden.
 
-```text
-GOOGLE_PLACES_API_KEY
-```
+Framework Preset: Next.js  
+Root Directory: `./`
 
-Dann Domain/Subdomain verbinden, z. B. import.fightbase.net.
+## Hinweis
+
+OpenStreetMap ist kostenlos, aber nicht jeder Verein ist dort vollständig gepflegt. Unvollständige Datensätze ohne klare Adresse werden nicht übernommen.

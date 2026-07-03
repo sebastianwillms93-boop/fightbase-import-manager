@@ -13,8 +13,9 @@ export default function Home() {
       alert("Bitte Stadt oder Landkreis eingeben.");
       return;
     }
+
     setLoading(true);
-    setStatus("Suche läuft...");
+    setStatus("Kostenlose Suche läuft über öffentliche Kartendaten...");
 
     try {
       const res = await fetch("/api/export", {
@@ -50,14 +51,27 @@ export default function Home() {
     <main className="page">
       <section className="card">
         <div className="badge">FightBase</div>
-        <h1>Import Manager</h1>
-        <p>Stadt eingeben, Kampfsportvereine finden und direkt als Wix-CMS-CSV exportieren.</p>
+        <h1>Import Manager V2</h1>
+        <p>
+          Kostenlose Version ohne Google API. Stadt oder Landkreis eingeben,
+          Kampfsportvereine suchen und direkt als Wix-CMS-CSV exportieren.
+        </p>
 
         <label>Stadt oder Landkreis</label>
-        <input value={city} onChange={(e) => setCity(e.target.value)} placeholder="z. B. Aachen, Köln, Düsseldorf" />
+        <input
+          value={city}
+          onChange={(e) => setCity(e.target.value)}
+          placeholder="z. B. Aachen, Köln, Düsseldorf"
+        />
 
         <label>Maximale Datensätze</label>
-        <input type="number" value={max} onChange={(e) => setMax(Number(e.target.value))} min="1" max="200" />
+        <input
+          type="number"
+          value={max}
+          onChange={(e) => setMax(Number(e.target.value))}
+          min="1"
+          max="200"
+        />
 
         <button onClick={createCsv} disabled={loading}>
           {loading ? "Erstelle CSV..." : "CSV erstellen"}
@@ -66,8 +80,12 @@ export default function Home() {
         {status && <div className="status">{status}</div>}
 
         <div className="hint">
-          Ausgabe: Title, Sportart, Mitglieder, Adresse, Web-site, Instagram, E-Mail,
-          Beschreibung, Freigabe erhalten, Gyms (Item), Gyms (List)
+          Ausgabe: Title, Sportart, Mitglieder, Adresse, Web-site, Instagram,
+          E-Mail, Beschreibung, Freigabe erhalten, Gyms (Item), Gyms (List).
+        </div>
+        <div className="small">
+          Datenquelle: öffentliche OpenStreetMap/Overpass-Daten. Unvollständige
+          Einträge ohne klare Adresse werden ausgelassen.
         </div>
       </section>
     </main>
