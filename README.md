@@ -1,27 +1,14 @@
-# FightBase Import Manager V2
+# FightBase Import Manager V2.1
 
 Kostenlose Version ohne Google API und ohne Google Cloud.
 
-## Funktionen
+## Neu in V2.1
 
-- Stadt oder Landkreis eingeben
-- öffentliche OpenStreetMap/Overpass-Daten durchsuchen
-- Kampfsport-Orte herausfiltern
-- CSV im Wix-CMS-Format exportieren
-- keine Kreditkarte nötig
-- keine Google Places API nötig
+- Strenger Kampfsport-Filter
+- Restaurants, Kirchen, Shops, Ärzte, Lager, Paketboxen usw. werden blockiert
+- Nur Einträge mit Kampfsport-Bezug werden exportiert
+- CSV bleibt im Wix-CMS-Format
 
-## Wix-CMS-Spalten
+## Datenquelle
 
-Title, Sportart, Mitglieder, Adresse, Web-site, Instagram, E-Mail, Beschreibung, Freigabe erhalten, Gyms (Item), Gyms (List)
-
-## Vercel
-
-Dieses Projekt kann direkt auf Vercel deployed werden.
-
-Framework Preset: Next.js  
-Root Directory: `./`
-
-## Hinweis
-
-OpenStreetMap ist kostenlos, aber nicht jeder Verein ist dort vollständig gepflegt. Unvollständige Datensätze ohne klare Adresse werden nicht übernommen.
+OpenStreetMap / Overpass API.
