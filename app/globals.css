@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #0d0d0d; color: white; }
+.page { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 30px; }
+.card { width: 100%; max-width: 620px; background: #151515; border: 1px solid #333; border-radius: 22px; padding: 32px; box-shadow: 0 20px 80px rgba(0,0,0,0.45); }
+.badge { display: inline-block; background: #ff6a00; color: #111; font-weight: 800; padding: 8px 14px; border-radius: 999px; margin-bottom: 18px; }
+h1 { margin: 0 0 10px; font-size: 38px; }
+p { color: #d4d4d4; line-height: 1.5; margin-bottom: 24px; }
+label { display: block; margin: 18px 0 8px; font-weight: 700; }
+input { width: 100%; padding: 14px 15px; border-radius: 12px; border: 1px solid #444; background: #0b0b0b; color: white; font-size: 16px; }
+button { margin-top: 24px; width: 100%; padding: 16px; border: none; border-radius: 14px; background: #ff6a00; color: #111; font-size: 18px; font-weight: 900; cursor: pointer; }
+button:disabled { opacity: 0.6; cursor: not-allowed; }
+.status { margin-top: 18px; background: #222; border-left: 4px solid #ff6a00; padding: 14px; border-radius: 10px; }
+.hint { margin-top: 22px; font-size: 13px; color: #aaa; line-height: 1.4; }
